@@ -41,48 +41,25 @@ const base = import.meta.env.BASE_URL;
 
       <div class="contact-form-section">
         <h2>Request a Quote</h2>
-        <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-          <input type="hidden" name="form-name" value="contact" />
-          <p class="hidden" style="display:none;">
-            <label>Don't fill this out: <input name="bot-field" /></label>
-          </p>
+        <p class="email-intro">Send us an email with your project details and we'll get back to you with a free estimate.</p>
 
-          <div class="form-group">
-            <label for="name">Name *</label>
-            <input type="text" id="name" name="name" required />
-          </div>
+        <a href="mailto:joco457535@gmail.com?subject=Quote%20Request&body=Project%20Type:%20%0A%0ADescription:%20%0A%0AMeasurements:%20%0A%0ALocation:%20" class="email-link">
+          <span class="email-icon">📧</span>
+          <span class="email-address">joco457535@gmail.com</span>
+        </a>
 
-          <div class="form-group">
-            <label for="email">Email *</label>
-            <input type="email" id="email" name="email" required />
-          </div>
+        <div class="email-tips">
+          <h3>For the best estimate, include:</h3>
+          <ul>
+            <li>Type of service needed (welding, covers, upholstery)</li>
+            <li>Project description and details</li>
+            <li>Measurements if applicable</li>
+            <li>Photos of the project (if possible)</li>
+            <li>Your location (for travel estimates)</li>
+          </ul>
+        </div>
 
-          <div class="form-group">
-            <label for="phone">Phone</label>
-            <input type="tel" id="phone" name="phone" />
-          </div>
-
-          <div class="form-group">
-            <label for="service">Service Needed *</label>
-            <select id="service" name="service" required>
-              <option value="">Select a service...</option>
-              <option value="welding">Welding</option>
-              <option value="covers">Covers & Tarps</option>
-              <option value="upholstery">Upholstery</option>
-              <option value="multiple">Multiple Services</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="message">Project Details *</label>
-            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your project. Include measurements, materials, and any other relevant details."></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary">Send Request</button>
-        </form>
-
-        <p class="form-note">* Required fields. We typically respond within 1-2 business days.</p>
+        <p class="response-note">We typically respond within 1-2 business days.</p>
       </div>
     </div>
 
@@ -91,7 +68,7 @@ const base = import.meta.env.BASE_URL;
       <div class="faq-grid">
         <div class="faq-item">
           <h4>How do I get a quote?</h4>
-          <p>Fill out the form above with your project details. Include measurements and photos if possible—they help us give you an accurate estimate.</p>
+          <p>Email us with your project details. Include measurements and photos if possible—they help us give you an accurate estimate.</p>
         </div>
         <div class="faq-item">
           <h4>Do you travel for welding jobs?</h4>
@@ -202,79 +179,81 @@ const base = import.meta.env.BASE_URL;
     text-decoration: underline;
   }
 
-  /* Form */
+  /* Contact Section */
   .contact-form-section {
     background: white;
     padding: 2rem;
     border-radius: 8px;
     box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: center;
   }
 
-  .contact-form {
-    display: flex;
-    flex-direction: column;
-    gap: 1.25rem;
+  .email-intro {
+    color: var(--color-gray);
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
   }
 
-  .form-group {
-    display: flex;
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-
-  .form-group label {
-    font-weight: 600;
-    color: var(--color-secondary);
-    font-size: 0.9rem;
-  }
-
-  .form-group input,
-  .form-group select,
-  .form-group textarea {
-    padding: 0.75rem;
-    border: 2px solid var(--color-gray-light);
-    border-radius: 4px;
-    font-size: 1rem;
-    font-family: inherit;
-    transition: border-color 0.2s;
-  }
-
-  .form-group input:focus,
-  .form-group select:focus,
-  .form-group textarea:focus {
-    outline: none;
-    border-color: var(--color-primary);
-  }
-
-  .form-group textarea {
-    resize: vertical;
-    min-height: 120px;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 0.875rem 2rem;
-    border-radius: 4px;
-    font-weight: 600;
-    transition: all 0.2s;
-    border: none;
-    cursor: pointer;
-    font-size: 1rem;
-  }
-
-  .btn-primary {
+  .email-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
     background: var(--color-primary);
     color: var(--color-dark);
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    margin-bottom: 2rem;
   }
 
-  .btn-primary:hover {
+  .email-link:hover {
     background: var(--color-primary-dark);
     transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(245, 158, 11, 0.4);
   }
 
-  .form-note {
-    margin-top: 1rem;
-    font-size: 0.85rem;
+  .email-icon {
+    font-size: 1.5rem;
+  }
+
+  .email-tips {
+    background: var(--color-light);
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: left;
+    margin-bottom: 1.5rem;
+  }
+
+  .email-tips h3 {
+    font-size: 1rem;
+    color: var(--color-dark);
+    margin-bottom: 0.75rem;
+  }
+
+  .email-tips ul {
+    list-style: none;
+    margin: 0;
+  }
+
+  .email-tips li {
+    padding: 0.35rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--color-secondary);
+    font-size: 0.95rem;
+  }
+
+  .email-tips li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--color-primary);
+  }
+
+  .response-note {
+    font-size: 0.9rem;
     color: var(--color-gray);
   }
 
