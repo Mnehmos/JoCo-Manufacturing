@@ -4,7 +4,7 @@ interface Props {
   description?: string;
 }
 
-const { title, description = "JoCo Manufacturing LLC - Welding, Custom Covers & Upholstery in Arizona" } = Astro.props;
+const { title, description = "JoCo Manufacturing LLC - Welding, Custom Covers & Upholstery in Arizona's Copper Corridor" } = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -48,7 +48,7 @@ const base = import.meta.env.BASE_URL;
         <div class="footer-brand">
           <span class="logo-joco">JoCo</span>
           <span class="logo-mfg">Manufacturing LLC</span>
-          <p>Arizona's trusted source for welding, custom covers, and upholstery.</p>
+          <p>Serving Arizona's Copper Corridor with quality welding, custom covers, and upholstery.</p>
         </div>
         <div class="footer-services">
           <h4>Services</h4>
@@ -60,9 +60,9 @@ const base = import.meta.env.BASE_URL;
         </div>
         <div class="footer-contact">
           <h4>Service Area</h4>
-          <p>Arizona</p>
-          <p>10 miles free • 50¢/mile after</p>
-          <p>Up to 50 miles travel radius</p>
+          <p>Safford • Thatcher • Pima</p>
+          <p>Clifton • Morenci • Wilcox</p>
+          <p class="travel-note">50 mile radius from Safford</p>
         </div>
       </div>
       <div class="footer-bottom">
@@ -84,15 +84,16 @@ const base = import.meta.env.BASE_URL;
 
 <style is:global>
   :root {
-    --color-primary: #f59e0b;
-    --color-primary-dark: #d97706;
-    --color-secondary: #1f2937;
-    --color-dark: #111827;
-    --color-light: #f9fafb;
-    --color-gray: #6b7280;
-    --color-gray-light: #e5e7eb;
-    --font-heading: 'Segoe UI', system-ui, sans-serif;
-    --font-body: 'Segoe UI', system-ui, sans-serif;
+    --color-primary: #b87333;
+    --color-primary-dark: #a06429;
+    --color-primary-light: #d4956a;
+    --color-secondary: #292524;
+    --color-dark: #1c1917;
+    --color-light: #fafaf9;
+    --color-gray: #78716c;
+    --color-gray-light: #e7e5e4;
+    --font-heading: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
   }
 
   * {
@@ -259,6 +260,12 @@ const base = import.meta.env.BASE_URL;
   .footer-contact p {
     color: var(--color-gray);
     margin-bottom: 0.25rem;
+  }
+
+  .footer-contact .travel-note {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--color-primary-light);
   }
 
   .footer-bottom {

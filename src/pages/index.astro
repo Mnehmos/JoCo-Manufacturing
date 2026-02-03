@@ -7,7 +7,7 @@ const base = import.meta.env.BASE_URL;
   <section class="hero">
     <div class="hero-content">
       <h1>Quality Craftsmanship.<br/>Built to Last.</h1>
-      <p>Welding, custom covers, and upholstery services in Arizona. 12 years of experience. Work that stands the test of time.</p>
+      <p>Welding, custom covers, and upholstery services in Arizona's Copper Corridor. 12 years of experience. Work that stands the test of time.</p>
       <div class="hero-buttons">
         <a href={`${base}contact/`} class="btn btn-primary">Get a Quote</a>
         <a href="#services" class="btn btn-secondary">Our Services</a>
@@ -64,8 +64,16 @@ const base = import.meta.env.BASE_URL;
 
   <section class="travel-info">
     <div class="travel-content">
-      <h2>We Come to You</h2>
-      <p>Mobile welding services across the greater Arizona area.</p>
+      <h2>Serving the Copper Corridor</h2>
+      <p>Mobile welding services based in Safford, serving Southeastern Arizona.</p>
+      <div class="service-towns">
+        <span>Safford</span>
+        <span>Thatcher</span>
+        <span>Pima</span>
+        <span>Clifton</span>
+        <span>Morenci</span>
+        <span>Wilcox</span>
+      </div>
       <div class="travel-details">
         <div class="travel-item">
           <span class="travel-value">10 mi</span>
@@ -77,7 +85,7 @@ const base = import.meta.env.BASE_URL;
         </div>
         <div class="travel-item">
           <span class="travel-value">50 mi</span>
-          <span class="travel-label">Service Radius</span>
+          <span class="travel-label">From Safford</span>
         </div>
       </div>
     </div>
@@ -107,7 +115,7 @@ const base = import.meta.env.BASE_URL;
     right: 0;
     bottom: 0;
     left: 0;
-    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f59e0b' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23b87333' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
   }
 
   .hero-content {
@@ -191,7 +199,7 @@ const base = import.meta.env.BASE_URL;
     align-items: center;
     justify-content: center;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(245, 158, 11, 0.3);
+    box-shadow: 0 10px 30px rgba(184, 115, 51, 0.4);
   }
 
   .badge-number {
@@ -316,7 +324,25 @@ const base = import.meta.env.BASE_URL;
 
   .travel-content > p {
     color: var(--color-gray-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .service-towns {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
     margin-bottom: 2rem;
+  }
+
+  .service-towns span {
+    background: rgba(184, 115, 51, 0.2);
+    color: var(--color-primary-light);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: 1px solid rgba(184, 115, 51, 0.3);
   }
 
   .travel-details {

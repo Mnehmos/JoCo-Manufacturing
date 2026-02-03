@@ -3,7 +3,7 @@ import Layout from '../layouts/Layout.astro';
 const base = import.meta.env.BASE_URL;
 ---
 
-<Layout title="Welding Services" description="Professional welding services in Arizona - MIG, TIG, stick welding on aluminum, stainless steel, and mild steel. 12 years experience.">
+<Layout title="Welding Services" description="Professional welding services in Arizona's Copper Corridor - MIG, TIG, stick welding. Wells, well heads, pipe work. Serving Safford, Clifton, Morenci.">
   <section class="page-hero">
     <h1>Welding Services</h1>
     <p>12 years of experience. Certified quality. Work that lasts.</p>
@@ -109,7 +109,7 @@ const base = import.meta.env.BASE_URL;
 
     <div class="travel-section">
       <h2>Mobile Welding Service</h2>
-      <p>We bring our equipment to you. Service available throughout the greater Arizona area.</p>
+      <p>We bring our equipment to you. Based in Safford, serving the Copper Corridor.</p>
       <div class="travel-info">
         <div class="travel-detail">
           <strong>First 10 miles:</strong> Free
@@ -118,6 +118,7 @@ const base = import.meta.env.BASE_URL;
           <strong>10-50 miles:</strong> 50¢ per mile
         </div>
       </div>
+      <p class="service-area">Safford • Thatcher • Pima • Clifton • Morenci • Wilcox</p>
     </div>
 
     <div class="cta-section">
@@ -304,6 +305,12 @@ const base = import.meta.env.BASE_URL;
 
   .travel-detail strong {
     color: var(--color-primary);
+  }
+
+  .service-area {
+    margin-top: 1.5rem;
+    color: var(--color-primary-light);
+    font-size: 0.9rem;
   }
 
   /* CTA */
