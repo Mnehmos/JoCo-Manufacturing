@@ -1,0 +1,308 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Upholstery Services" description="Furniture and vehicle upholstery mending and alterations in Arizona. Bring your worn pieces back to life.">
+  <section class="page-hero">
+    <h1>Upholstery Services</h1>
+    <p>Restoring comfort and style to furniture and vehicles.</p>
+  </section>
+
+  <section class="content">
+    <div class="intro">
+      <h2>Breathe New Life Into Your Pieces</h2>
+      <p>Don't throw it out—fix it up. Whether it's a family heirloom chair with worn fabric, a vehicle seat that's seen better days, or custom alterations to make something fit just right, JoCo Manufacturing provides quality upholstery work that restores function and appearance.</p>
+    </div>
+
+    <div class="coming-soon">
+      <div class="badge">Full Shop Coming Soon</div>
+      <p>We're expanding our upholstery capabilities. Currently offering mending and alterations, with full reupholstery services on the way.</p>
+    </div>
+
+    <div class="services-section">
+      <h2>Current Services</h2>
+      <div class="services-grid">
+        <div class="service-card available">
+          <h3>🪑 Furniture Mending</h3>
+          <p>Repair tears, worn spots, and damaged sections on sofas, chairs, ottomans, and more. We match materials as closely as possible for seamless repairs.</p>
+          <span class="status available">Available Now</span>
+        </div>
+
+        <div class="service-card available">
+          <h3>🚗 Vehicle Upholstery Repair</h3>
+          <p>Fix rips, burns, and wear on car, truck, and RV seats. Restore your interior without the cost of full replacement.</p>
+          <span class="status available">Available Now</span>
+        </div>
+
+        <div class="service-card available">
+          <h3>✂️ Alterations</h3>
+          <p>Modify existing upholstery to fit new purposes, resize cushions, or update the look of your furniture with new details.</p>
+          <span class="status available">Available Now</span>
+        </div>
+
+        <div class="service-card coming">
+          <h3>🛋️ Full Reupholstery</h3>
+          <p>Complete fabric replacement for furniture pieces. Strip down to the frame and rebuild with new materials.</p>
+          <span class="status coming">Coming Soon</span>
+        </div>
+
+        <div class="service-card coming">
+          <h3>🎨 Custom Fabrication</h3>
+          <p>Custom cushions, headboards, and upholstered pieces built to your specifications.</p>
+          <span class="status coming">Coming Soon</span>
+        </div>
+
+        <div class="service-card coming">
+          <h3>⛵ Marine & Outdoor</h3>
+          <p>Boat seats, patio furniture, and outdoor cushions using weather-resistant materials.</p>
+          <span class="status coming">Coming Soon</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="what-we-fix">
+      <h2>What We Can Fix Now</h2>
+      <div class="fix-columns">
+        <div class="fix-column">
+          <h4>Furniture</h4>
+          <ul>
+            <li>Sofas & couches</li>
+            <li>Armchairs & recliners</li>
+            <li>Dining chairs</li>
+            <li>Ottomans & benches</li>
+            <li>Office chairs</li>
+          </ul>
+        </div>
+        <div class="fix-column">
+          <h4>Vehicles</h4>
+          <ul>
+            <li>Car & truck seats</li>
+            <li>RV interiors</li>
+            <li>Headliners</li>
+            <li>Door panels</li>
+            <li>Center consoles</li>
+          </ul>
+        </div>
+        <div class="fix-column">
+          <h4>Common Issues</h4>
+          <ul>
+            <li>Tears & rips</li>
+            <li>Burn holes</li>
+            <li>Worn fabric</li>
+            <li>Loose seams</li>
+            <li>Faded areas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <h2>Have Something That Needs Repair?</h2>
+      <p>Send us photos and measurements for a free estimate.</p>
+      <a href={`${base}contact/`} class="btn btn-primary">Get an Estimate</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-secondary) 100%);
+    color: var(--color-light);
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+
+  .page-hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+
+  .page-hero p {
+    font-size: 1.25rem;
+    color: var(--color-gray-light);
+  }
+
+  .content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+  }
+
+  .content > div {
+    margin-bottom: 4rem;
+  }
+
+  .content h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    color: var(--color-dark);
+  }
+
+  .intro p {
+    font-size: 1.125rem;
+    color: var(--color-gray);
+    line-height: 1.8;
+  }
+
+  /* Coming Soon Banner */
+  .coming-soon {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .coming-soon .badge {
+    display: inline-block;
+    background: var(--color-dark);
+    color: var(--color-light);
+    padding: 0.5rem 1.5rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+  }
+
+  .coming-soon p {
+    color: var(--color-dark);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* Services */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: relative;
+    border: 2px solid transparent;
+  }
+
+  .service-card.available {
+    border-color: var(--color-primary);
+  }
+
+  .service-card.coming {
+    opacity: 0.7;
+    border-color: var(--color-gray-light);
+  }
+
+  .service-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.75rem;
+    color: var(--color-dark);
+  }
+
+  .service-card p {
+    color: var(--color-gray);
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+  }
+
+  .status {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+
+  .status.available {
+    background: #d1fae5;
+    color: #065f46;
+  }
+
+  .status.coming {
+    background: var(--color-gray-light);
+    color: var(--color-gray);
+  }
+
+  /* What We Fix */
+  .fix-columns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+  }
+
+  .fix-column h4 {
+    color: var(--color-primary);
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-primary);
+  }
+
+  .fix-column ul {
+    list-style: none;
+  }
+
+  .fix-column li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--color-secondary);
+  }
+
+  .fix-column li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--color-primary);
+  }
+
+  /* CTA */
+  .cta-section {
+    text-align: center;
+    padding: 3rem;
+    background: var(--color-secondary);
+    border-radius: 8px;
+    color: var(--color-light);
+  }
+
+  .cta-section h2 {
+    color: var(--color-light);
+  }
+
+  .cta-section p {
+    color: var(--color-gray-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.875rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+
+  .btn-primary {
+    background: var(--color-primary);
+    color: var(--color-dark);
+  }
+
+  .btn-primary:hover {
+    background: var(--color-primary-dark);
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 768px) {
+    .page-hero h1 {
+      font-size: 2rem;
+    }
+  }
+</style>

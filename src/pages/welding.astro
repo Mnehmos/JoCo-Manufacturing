@@ -1,0 +1,364 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout title="Welding Services" description="Professional welding services in Arizona - MIG, TIG, stick welding on aluminum, stainless steel, and mild steel. 12 years experience.">
+  <section class="page-hero">
+    <h1>Welding Services</h1>
+    <p>12 years of experience. Certified quality. Work that lasts.</p>
+  </section>
+
+  <section class="content">
+    <div class="intro">
+      <h2>Professional Welding You Can Trust</h2>
+      <p>With over 12 years of hands-on experience and certifications in 2G, 3G, and 4G positions, JoCo Manufacturing delivers welding work that meets the highest standards. Whether it's structural steel, pipe work, or custom fabrication, we bring the expertise and equipment to get the job done right.</p>
+    </div>
+
+    <div class="capabilities">
+      <h2>Welding Capabilities</h2>
+      <div class="capability-grid">
+        <div class="capability-card">
+          <h3>MIG Welding</h3>
+          <p>Fast, efficient welding for production work and general fabrication. Clean welds on mild steel and aluminum.</p>
+        </div>
+        <div class="capability-card">
+          <h3>TIG Welding</h3>
+          <p>Precision welding for aluminum, stainless steel, and applications requiring superior finish and control.</p>
+        </div>
+        <div class="capability-card">
+          <h3>Stick Welding</h3>
+          <p>Versatile field welding for structural work, repairs, and outdoor applications in any condition.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="materials">
+      <h2>Materials We Work With</h2>
+      <ul class="material-list">
+        <li>
+          <span class="material-name">Mild Steel</span>
+          <span class="material-desc">Structural, decorative, and general fabrication</span>
+        </li>
+        <li>
+          <span class="material-name">Stainless Steel</span>
+          <span class="material-desc">Food-grade, marine, and corrosion-resistant applications</span>
+        </li>
+        <li>
+          <span class="material-name">Aluminum</span>
+          <span class="material-desc">Lightweight fabrication, repairs, and custom work</span>
+        </li>
+        <li>
+          <span class="material-name">Pipe</span>
+          <span class="material-desc">Water lines, structural pipe, and industrial applications</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="services-list">
+      <h2>What We Weld</h2>
+      <div class="services-grid">
+        <div class="service-item">
+          <h4>🚰 Pipe & Plumbing</h4>
+          <p>Water lines, irrigation systems, and pipe repairs</p>
+        </div>
+        <div class="service-item">
+          <h4>💧 Sprinkler Systems</h4>
+          <p>Installation, repairs, and custom configurations</p>
+        </div>
+        <div class="service-item">
+          <h4>🏗️ Fences & Gates</h4>
+          <p>Security fencing, decorative gates, and repairs</p>
+        </div>
+        <div class="service-item">
+          <h4>💧 Wells & Well Heads</h4>
+          <p>Well casing, pump stands, and related infrastructure</p>
+        </div>
+        <div class="service-item">
+          <h4>🔧 Custom Fabrication</h4>
+          <p>Brackets, frames, and one-off projects</p>
+        </div>
+        <div class="service-item">
+          <h4>🛠️ Repairs</h4>
+          <p>Equipment repair, crack fixes, and reinforcement</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="certifications">
+      <h2>Certifications & Experience</h2>
+      <div class="cert-grid">
+        <div class="cert-item">
+          <span class="cert-badge">2G</span>
+          <span class="cert-label">Horizontal Position</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-badge">3G</span>
+          <span class="cert-label">Vertical Position</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-badge">4G</span>
+          <span class="cert-label">Overhead Position</span>
+        </div>
+        <div class="cert-item">
+          <span class="cert-badge">12+</span>
+          <span class="cert-label">Years Experience</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="travel-section">
+      <h2>Mobile Welding Service</h2>
+      <p>We bring our equipment to you. Service available throughout the greater Arizona area.</p>
+      <div class="travel-info">
+        <div class="travel-detail">
+          <strong>First 10 miles:</strong> Free
+        </div>
+        <div class="travel-detail">
+          <strong>10-50 miles:</strong> 50¢ per mile
+        </div>
+      </div>
+    </div>
+
+    <div class="cta-section">
+      <h2>Get Your Project Started</h2>
+      <p>Contact us for a free estimate on your welding project.</p>
+      <a href={`${base}contact/`} class="btn btn-primary">Request a Quote</a>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-hero {
+    background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-secondary) 100%);
+    color: var(--color-light);
+    padding: 4rem 2rem;
+    text-align: center;
+  }
+
+  .page-hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+
+  .page-hero p {
+    font-size: 1.25rem;
+    color: var(--color-gray-light);
+  }
+
+  .content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+  }
+
+  .content > div {
+    margin-bottom: 4rem;
+  }
+
+  .content h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
+    color: var(--color-dark);
+  }
+
+  .intro p {
+    font-size: 1.125rem;
+    color: var(--color-gray);
+    line-height: 1.8;
+  }
+
+  /* Capabilities */
+  .capability-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .capability-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    border-left: 4px solid var(--color-primary);
+  }
+
+  .capability-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-dark);
+  }
+
+  .capability-card p {
+    color: var(--color-gray);
+    font-size: 0.95rem;
+  }
+
+  /* Materials */
+  .material-list {
+    list-style: none;
+  }
+
+  .material-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    border-bottom: 1px solid var(--color-gray-light);
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .material-name {
+    font-weight: 600;
+    color: var(--color-dark);
+  }
+
+  .material-desc {
+    color: var(--color-gray);
+  }
+
+  /* Services Grid */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .service-item {
+    background: var(--color-light);
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid var(--color-gray-light);
+  }
+
+  .service-item h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--color-dark);
+  }
+
+  .service-item p {
+    color: var(--color-gray);
+    font-size: 0.9rem;
+  }
+
+  /* Certifications */
+  .cert-grid {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+
+  .cert-item {
+    text-align: center;
+  }
+
+  .cert-badge {
+    display: block;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    background: var(--color-primary);
+    color: var(--color-dark);
+    font-size: 1.75rem;
+    font-weight: 800;
+    border-radius: 50%;
+    margin: 0 auto 0.5rem;
+  }
+
+  .cert-label {
+    font-size: 0.875rem;
+    color: var(--color-gray);
+  }
+
+  /* Travel */
+  .travel-section {
+    background: var(--color-secondary);
+    color: var(--color-light);
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+  }
+
+  .travel-section h2 {
+    color: var(--color-light);
+  }
+
+  .travel-section > p {
+    color: var(--color-gray-light);
+    margin-bottom: 1.5rem;
+  }
+
+  .travel-info {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .travel-detail {
+    color: var(--color-light);
+  }
+
+  .travel-detail strong {
+    color: var(--color-primary);
+  }
+
+  /* CTA */
+  .cta-section {
+    text-align: center;
+    padding: 3rem;
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+    border-radius: 8px;
+    color: var(--color-dark);
+  }
+
+  .cta-section h2 {
+    color: var(--color-dark);
+  }
+
+  .cta-section p {
+    margin-bottom: 1.5rem;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.875rem 2rem;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.2s;
+  }
+
+  .btn-primary {
+    background: var(--color-dark);
+    color: var(--color-light);
+  }
+
+  .btn-primary:hover {
+    background: var(--color-secondary);
+    transform: translateY(-2px);
+  }
+
+  @media (max-width: 768px) {
+    .page-hero h1 {
+      font-size: 2rem;
+    }
+
+    .material-list li {
+      flex-direction: column;
+    }
+
+    .cert-grid {
+      gap: 1rem;
+    }
+
+    .cert-badge {
+      width: 60px;
+      height: 60px;
+      line-height: 60px;
+      font-size: 1.25rem;
+    }
+  }
+</style>
