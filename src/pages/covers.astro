@@ -1,338 +1,428 @@
 ---
 import Layout from '../layouts/Layout.astro';
-const base = import.meta.env.BASE_URL;
 ---
 
-<Layout title="Custom Covers & Tarps" description="Custom-made protective covers and tarps in Arizona - RV covers, vehicle covers, water cube covers. UV-resistant materials built to last.">
+<Layout
+  title="Custom Covers & Tarps"
+  description="Custom covers and tarps built for Arizona sun. UV-resistant fabric and thread, double-stitched seams, reinforced grommets. RV covers, water cube covers, motorcycle covers, equipment tarps."
+>
+  <!-- PAGE HERO -->
   <section class="page-hero">
-    <h1>Custom Covers & Tarps</h1>
-    <p>Built tough for Arizona's sun. Made to last.</p>
+    <svg class="hero-topo" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#b1551f" stroke-width="0.5">
+        <path d="M0,300 Q200,260 400,280 T800,250 T1200,260" />
+        <path d="M0,240 Q200,180 400,220 T800,180 T1200,200" />
+        <path d="M0,180 Q200,110 400,150 T800,110 T1200,140" />
+        <path d="M0,120 Q200,40 400,80 T800,50 T1200,80" />
+      </g>
+    </svg>
+    <div class="page-hero-inner">
+      <div class="page-hero-eyebrow">02 / COVERS</div>
+      <h1>Custom Covers<br />&amp; <span class="accent">Tarps.</span></h1>
+      <p class="page-hero-sub">
+        UV-resistant fabric and thread, reinforced stress points, double-stitched seams, real grommets. Built to size, built to last in Arizona sun.
+      </p>
+    </div>
   </section>
 
-  <section class="content">
-    <div class="intro">
-      <h2>Protection That Lasts</h2>
-      <p>Arizona's intense sun can destroy equipment, vehicles, and materials in no time. Our custom covers and tarps are made with high-quality UV-resistant fabric and thread, designed to withstand the desert climate and protect your investments for years to come.</p>
+  <!-- INTRO -->
+  <section class="intro-band">
+    <div class="intro-inner">
+      <p>
+        A &ldquo;cover&rdquo; from the chain hardware store will fall apart in two summers out here. The fabric goes brittle, the thread fails before the fabric does, the grommets pull through. We build covers from the same materials industrial work uses &mdash; and we sew the thread to outlast the fabric, not the other way around.
+      </p>
     </div>
+  </section>
 
-    <div class="features">
-      <h2>Why Our Covers Stand Out</h2>
-      <div class="feature-grid">
-        <div class="feature-card">
-          <div class="feature-icon">☀️</div>
+  <!-- WHY OURS HOLD UP -->
+  <section class="section-light">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-num">01 / WHY OURS HOLD UP</div>
+        <h2 class="section-title">Built for the <em>desert.</em></h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-num">01</div>
           <h3>UV-Resistant Fabric</h3>
-          <p>Industrial-grade materials that won't fade, crack, or deteriorate under constant sun exposure.</p>
+          <p>Industrial-grade material. Won&rsquo;t fade, crack, or go brittle in constant sun. Same family of fabric used on commercial awnings and trailer covers.</p>
         </div>
-        <div class="feature-card">
-          <div class="feature-icon">🧵</div>
+        <div class="feature-card reveal">
+          <div class="feature-num">02</div>
           <h3>UV-Resistant Thread</h3>
-          <p>Matching thread that holds up as long as the fabric—no weak seams that fail early.</p>
+          <p>Matching-spec thread that holds as long as the fabric. No covers that look fine but split at every seam after a year.</p>
         </div>
-        <div class="feature-card">
-          <div class="feature-icon">📐</div>
+        <div class="feature-card reveal">
+          <div class="feature-num">03</div>
+          <h3>Reinforced Stress Points</h3>
+          <p>Corners, edges, and tie-down loops doubled and bound. The first place a generic cover fails is the first place ours is reinforced.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-num">04</div>
           <h3>Custom Fit</h3>
-          <p>Made to your exact specifications. No generic sizes that don't quite work.</p>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon">💪</div>
-          <h3>Heavy-Duty Construction</h3>
-          <p>Reinforced stress points, quality grommets, and double-stitched seams.</p>
+          <p>Measured to your unit. No baggy slack flapping in the wind, no tight spots tearing under tension. Right-size the first time.</p>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="products">
-      <h2>What We Make</h2>
-      <div class="product-grid">
-        <div class="product-card">
-          <div class="product-header">
-            <h3>🚐 RV Covers</h3>
+  <!-- WHAT WE MAKE -->
+  <section class="section-dark">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-num on-dark">02 / WHAT WE MAKE</div>
+        <h2 class="section-title on-dark">If it sits outside,<br />we can <em>cover it.</em></h2>
+      </div>
+
+      <div class="products-grid">
+        <div class="product reveal">
+          <div class="product-head">
+            <div class="product-num">RV</div>
+            <h3>RV Covers</h3>
           </div>
-          <p>Full and partial RV covers designed to protect your investment from sun damage, dust, and debris. Custom-fitted to your specific RV model.</p>
+          <p>Full and partial covers built to your specific RV. Slide-out panels, roof-only options, and add-on accessories for windshields and tires.</p>
           <ul>
             <li>Full RV covers</li>
             <li>Roof-only covers</li>
-            <li>Windshield & tire covers</li>
+            <li>Windshield &amp; tire covers</li>
             <li>Slide-out covers</li>
           </ul>
         </div>
 
-        <div class="product-card">
-          <div class="product-header">
-            <h3>💧 Water Cube Covers</h3>
+        <div class="product reveal">
+          <div class="product-head">
+            <div class="product-num">H2O</div>
+            <h3>Water Cube &amp; Tank Covers</h3>
           </div>
-          <p>Keep your water storage clean and algae-free. Our covers block sunlight while allowing airflow to prevent condensation.</p>
+          <p>Block sun on stored water without trapping condensation. IBC totes, ag tanks, custom storage rigs &mdash; sized to your container.</p>
           <ul>
             <li>IBC tote covers</li>
             <li>Tank covers</li>
-            <li>Custom water storage solutions</li>
+            <li>Custom water-storage covers</li>
           </ul>
         </div>
 
-        <div class="product-card">
-          <div class="product-header">
-            <h3>🏍️ Bike & Motorcycle Covers</h3>
+        <div class="product reveal">
+          <div class="product-head">
+            <div class="product-num">2WHL</div>
+            <h3>Bike &amp; Motorcycle</h3>
           </div>
-          <p>Fitted covers for motorcycles, ATVs, and bikes. Protect paint, seats, and electronics from the elements.</p>
+          <p>Fitted covers for motorcycles, ATVs, UTVs, and bikes. Protect paint, electronics, and seats from sun and dust.</p>
           <ul>
             <li>Motorcycle covers</li>
-            <li>ATV & UTV covers</li>
+            <li>ATV &amp; UTV covers</li>
             <li>Bicycle covers</li>
           </ul>
         </div>
 
-        <div class="product-card">
-          <div class="product-header">
-            <h3>🛠️ Custom Tarps</h3>
+        <div class="product reveal">
+          <div class="product-head">
+            <div class="product-num">JOB</div>
+            <h3>Equipment &amp; Custom Tarps</h3>
           </div>
-          <p>Whatever you need covered, we can make it. Equipment, lumber, hay bales, trailers—you name it.</p>
+          <p>Whatever you need covered, we can build it. Equipment, lumber, hay, trailers, industrial loads &mdash; sized and reinforced to the job.</p>
           <ul>
             <li>Equipment tarps</li>
             <li>Trailer covers</li>
-            <li>Hay & feed covers</li>
+            <li>Hay &amp; feed covers</li>
             <li>Industrial tarps</li>
           </ul>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="process">
-      <h2>How It Works</h2>
+  <!-- PROCESS -->
+  <section class="section-light">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-num">03 / HOW IT WORKS</div>
+        <h2 class="section-title">From measurement<br />to <em>finished cover.</em></h2>
+      </div>
+
       <div class="process-steps">
-        <div class="step">
-          <span class="step-number">1</span>
-          <h4>Measure</h4>
-          <p>Provide measurements or we'll come measure for you</p>
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-title">Measure</div>
+          <div class="step-desc">Send measurements or we&rsquo;ll come measure within service range. Photos help.</div>
         </div>
-        <div class="step">
-          <span class="step-number">2</span>
-          <h4>Design</h4>
-          <p>We'll discuss features, attachment points, and fabric options</p>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <div class="step-title">Design</div>
+          <div class="step-desc">Spec the fabric, attachment points, vents, and reinforcement. We quote firm.</div>
         </div>
-        <div class="step">
-          <span class="step-number">3</span>
-          <h4>Build</h4>
-          <p>Your cover is crafted with precision and quality materials</p>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <div class="step-title">Build</div>
+          <div class="step-desc">Cut, sew, reinforce, and grommet. Built in the shop, to your exact spec.</div>
         </div>
-        <div class="step">
-          <span class="step-number">4</span>
-          <h4>Deliver</h4>
-          <p>Pick up or we'll deliver within our service area</p>
+        <div class="step reveal">
+          <div class="step-num">04</div>
+          <div class="step-title">Deliver</div>
+          <div class="step-desc">Pickup or delivery within the service area. Fitted at hand-off if needed.</div>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="cta-section">
-      <h2>Get a Custom Quote</h2>
-      <p>Tell us what you need covered and we'll provide a free estimate.</p>
-      <a href={`${base}contact/`} class="btn btn-primary">Request a Quote</a>
+  <!-- CTA -->
+  <section class="cta-block">
+    <div class="cta-inner">
+      <h2>Got something<br />that needs covered?</h2>
+      <p>Send measurements and photos for the fastest quote.</p>
+      <div class="cta-phones">
+        <a class="cta-phone" href="tel:9288755058">
+          <span class="cta-phone-name">Josephine</span>
+          <span class="cta-phone-num">(928) 875-5058</span>
+        </a>
+        <a class="cta-phone" href="tel:9283226084">
+          <span class="cta-phone-name">Levario</span>
+          <span class="cta-phone-num">(928) 322-6084</span>
+        </a>
+      </div>
+      <div class="cta-email">
+        Or email <a href="mailto:joco457535@gmail.com">joco457535@gmail.com</a>
+      </div>
     </div>
   </section>
 </Layout>
 
 <style>
+  /* === PAGE HERO === */
   .page-hero {
-    background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-secondary) 100%);
-    color: var(--color-light);
-    padding: 4rem 2rem;
-    text-align: center;
-  }
-
-  .page-hero h1 {
-    font-size: 3rem;
-    font-weight: 800;
-    margin-bottom: 0.5rem;
-  }
-
-  .page-hero p {
-    font-size: 1.25rem;
-    color: var(--color-gray-light);
-  }
-
-  .content {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 3rem 2rem;
-  }
-
-  .content > div {
-    margin-bottom: 4rem;
-  }
-
-  .content h2 {
-    font-size: 1.75rem;
-    margin-bottom: 1rem;
-    color: var(--color-dark);
-  }
-
-  .intro p {
-    font-size: 1.125rem;
-    color: var(--color-gray);
-    line-height: 1.8;
-  }
-
-  /* Features */
-  .feature-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.5rem;
-  }
-
-  .feature-card {
-    text-align: center;
-    padding: 1.5rem;
-  }
-
-  .feature-icon {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-  }
-
-  .feature-card h3 {
-    font-size: 1.1rem;
-    margin-bottom: 0.5rem;
-    color: var(--color-dark);
-  }
-
-  .feature-card p {
-    color: var(--color-gray);
-    font-size: 0.9rem;
-  }
-
-  /* Products */
-  .product-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-  }
-
-  .product-card {
-    background: white;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: relative;
+    background: var(--charcoal);
+    color: var(--bone);
+    padding: 80px 24px 90px;
     overflow: hidden;
   }
-
-  .product-header {
-    background: var(--color-secondary);
-    color: var(--color-light);
-    padding: 1rem 1.5rem;
+  .page-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 70% 60% at 70% 30%, rgba(177, 85, 31, 0.20), transparent 60%),
+      radial-gradient(ellipse 60% 80% at 10% 80%, rgba(107, 40, 20, 0.30), transparent 60%);
+  }
+  .hero-topo {
+    position: absolute;
+    inset: 0;
+    opacity: 0.10;
+    pointer-events: none;
+  }
+  .page-hero-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+  .page-hero-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--copper-bright);
+    margin-bottom: 16px;
+    border-top: 3px solid var(--copper-bright);
+    padding-top: 8px;
+    display: inline-block;
+  }
+  .page-hero h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(48px, 9vw, 128px);
+    line-height: 0.85;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    margin-bottom: 28px;
+  }
+  .page-hero h1 .accent { color: var(--copper-bright); }
+  .page-hero-sub {
+    font-size: clamp(16px, 1.5vw, 20px);
+    max-width: 640px;
+    color: var(--bone-2);
+    line-height: 1.55;
   }
 
-  .product-header h3 {
-    margin: 0;
-    font-size: 1.25rem;
+  /* === INTRO BAND === */
+  .intro-band {
+    background: var(--bone);
+    color: var(--charcoal);
+    padding: 60px 24px;
+    border-bottom: 2px solid var(--charcoal);
+  }
+  .intro-inner {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .intro-inner p {
+    font-size: clamp(20px, 2.4vw, 28px);
+    line-height: 1.4;
   }
 
-  .product-card > p {
-    padding: 1.5rem 1.5rem 1rem;
-    color: var(--color-gray);
-    font-size: 0.95rem;
+  /* === SECTION === */
+  .section-light {
+    background: var(--bone);
+    color: var(--charcoal);
+    padding: 100px 24px;
+  }
+  .section-dark {
+    background: var(--charcoal);
+    color: var(--bone);
+    padding: 100px 24px;
+  }
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  .section-head {
+    margin-bottom: 60px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 40px;
+    align-items: end;
+  }
+  .section-title.on-dark { color: var(--bone); }
+  .section-title.on-dark em { color: var(--copper-bright); }
+
+  /* === FEATURES === */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    border: 2px solid var(--charcoal);
+  }
+  .feature-card {
+    padding: 32px 28px;
+    border-right: 2px solid var(--charcoal);
+    background: var(--bone);
+    transition: background 0.2s;
+    min-height: 240px;
+  }
+  .feature-card:last-child { border-right: none; }
+  .feature-card:hover { background: var(--bone-2); }
+  .feature-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--copper);
+    margin-bottom: 16px;
+  }
+  .feature-card h3 {
+    font-family: 'Anton', sans-serif;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin-bottom: 12px;
+    line-height: 1;
+  }
+  .feature-card p {
+    font-size: 14px;
+    color: var(--charcoal-2);
+    line-height: 1.6;
   }
 
-  .product-card ul {
-    padding: 0 1.5rem 1.5rem 2.5rem;
-    color: var(--color-secondary);
+  /* === PRODUCTS === */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0;
+    border: 1px solid var(--line);
   }
-
-  .product-card li {
-    padding: 0.25rem 0;
-    font-size: 0.9rem;
+  .product {
+    padding: 32px 32px 36px;
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    background: var(--charcoal-2);
+    transition: background 0.2s;
   }
-
-  /* Process */
-  .process-steps {
+  .product:hover { background: #322920; }
+  .product-head {
     display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 1rem;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .product-num {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    color: var(--charcoal);
+    background: var(--copper-bright);
+    padding: 6px 12px;
+    letter-spacing: 0.04em;
+    transform: skew(-8deg);
+    flex-shrink: 0;
+  }
+  .product-head h3 {
+    font-family: 'Anton', sans-serif;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    line-height: 1;
+  }
+  .product p {
+    font-size: 14px;
+    color: var(--bone-2);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+  .product ul {
+    list-style: none;
+  }
+  .product li {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    color: var(--bone);
+    padding: 6px 0;
+    padding-left: 18px;
+    position: relative;
+    letter-spacing: 0.04em;
+  }
+  .product li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--copper-bright);
   }
 
+  /* === PROCESS STEPS === */
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
   .step {
-    flex: 1;
-    min-width: 150px;
-    text-align: center;
-    padding: 1rem;
+    padding: 32px 24px;
+    border-right: 1px dashed var(--charcoal);
+  }
+  .step:last-child { border-right: none; }
+  .step-num {
+    font-family: 'Anton', sans-serif;
+    font-size: 80px;
+    line-height: 0.85;
+    color: var(--copper);
+    margin-bottom: 16px;
+  }
+  .step-title {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    letter-spacing: 0.02em;
+  }
+  .step-desc {
+    font-size: 14px;
+    color: var(--charcoal-2);
+    line-height: 1.55;
   }
 
-  .step-number {
-    display: inline-block;
-    width: 50px;
-    height: 50px;
-    line-height: 50px;
-    background: var(--color-primary);
-    color: var(--color-dark);
-    font-size: 1.5rem;
-    font-weight: 800;
-    border-radius: 50%;
-    margin-bottom: 1rem;
-  }
-
-  .step h4 {
-    font-size: 1.1rem;
-    margin-bottom: 0.5rem;
-    color: var(--color-dark);
-  }
-
-  .step p {
-    color: var(--color-gray);
-    font-size: 0.9rem;
-  }
-
-  /* CTA */
-  .cta-section {
-    text-align: center;
-    padding: 3rem;
-    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
-    border-radius: 8px;
-    color: var(--color-dark);
-  }
-
-  .cta-section h2 {
-    color: var(--color-dark);
-  }
-
-  .cta-section p {
-    margin-bottom: 1.5rem;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 0.875rem 2rem;
-    border-radius: 4px;
-    font-weight: 600;
-    transition: all 0.2s;
-  }
-
-  .btn-primary {
-    background: var(--color-dark);
-    color: var(--color-light);
-  }
-
-  .btn-primary:hover {
-    background: var(--color-secondary);
-    transform: translateY(-2px);
-  }
-
-  @media (max-width: 768px) {
-    .page-hero h1 {
-      font-size: 2rem;
-    }
-
-    .process-steps {
-      flex-direction: column;
-    }
-
-    .step {
-      display: flex;
-      align-items: center;
-      text-align: left;
-      gap: 1rem;
-    }
-
-    .step-number {
-      margin-bottom: 0;
-      flex-shrink: 0;
-    }
+  /* === RESPONSIVE === */
+  @media (max-width: 880px) {
+    .page-hero { padding: 60px 20px 70px; }
+    .section-light, .section-dark { padding: 70px 20px; }
+    .section-head { grid-template-columns: 1fr; gap: 16px; }
+    .step { border-right: none; border-bottom: 1px dashed var(--charcoal); padding: 24px 0; }
+    .step:last-child { border-bottom: none; }
   }
 </style>

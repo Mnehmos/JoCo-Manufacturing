@@ -1,371 +1,559 @@
 ---
 import Layout from '../layouts/Layout.astro';
-const base = import.meta.env.BASE_URL;
 ---
 
-<Layout title="Welding Services" description="Professional welding services in Arizona's Copper Corridor - MIG, TIG, stick welding. Wells, well heads, pipe work. Serving Safford, Clifton, Morenci.">
+<Layout
+  title="Welding Services"
+  description="Welding and fabrication in Arizona's Copper Corridor — MIG, TIG, stick on mild steel, stainless, aluminum, pipe. 2G/3G/4G certified. 12 years experience. Mobile to Safford, Thatcher, Pima, Clifton, Morenci, Willcox."
+>
+  <!-- PAGE HERO -->
   <section class="page-hero">
-    <h1>Welding Services</h1>
-    <p>12 years of experience. Certified quality. Work that lasts.</p>
+    <svg class="hero-topo" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke="#b1551f" stroke-width="0.5">
+        <path d="M0,300 Q200,260 400,280 T800,250 T1200,260" />
+        <path d="M0,240 Q200,180 400,220 T800,180 T1200,200" />
+        <path d="M0,180 Q200,110 400,150 T800,110 T1200,140" />
+        <path d="M0,120 Q200,40 400,80 T800,50 T1200,80" />
+      </g>
+    </svg>
+    <div class="page-hero-inner">
+      <div class="page-hero-eyebrow">01 / WELDING</div>
+      <h1>Welding &amp; <span class="accent">Fabrication.</span></h1>
+      <p class="page-hero-sub">
+        12 years on the torch. Certified across 2G, 3G, and 4G. MIG, TIG, and stick on mild steel, stainless, aluminum, and pipe. Shop work and mobile.
+      </p>
+    </div>
   </section>
 
-  <section class="content">
-    <div class="intro">
-      <h2>Professional Welding You Can Trust</h2>
-      <p>With over 12 years of hands-on experience and certifications in 2G, 3G, and 4G positions, JoCo Manufacturing delivers welding work that meets the highest standards. Whether it's structural steel, pipe work, or custom fabrication, we bring the expertise and equipment to get the job done right.</p>
+  <!-- INTRO -->
+  <section class="intro-band">
+    <div class="intro-inner">
+      <p>
+        Cracked frames, broken brackets, equipment damage, custom builds, pipe runs, fence and gate work, sprinkler systems, wells and well heads. If it&rsquo;s metal and it&rsquo;s broke or needs to be made &mdash; bring it to the shop or we come to it.
+      </p>
     </div>
+  </section>
 
-    <div class="capabilities">
-      <h2>Welding Capabilities</h2>
-      <div class="capability-grid">
-        <div class="capability-card">
-          <h3>MIG Welding</h3>
-          <p>Fast, efficient welding for production work and general fabrication. Clean welds on mild steel and aluminum.</p>
+  <!-- PROCESSES -->
+  <section class="section-light">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-num">01 / PROCESSES</div>
+        <h2 class="section-title">Three torches.<br /><em>Right one for the job.</em></h2>
+      </div>
+
+      <div class="proc-grid">
+        <div class="proc-card reveal">
+          <div class="proc-num">MIG</div>
+          <h3>Wire-feed</h3>
+          <p>Fast, clean welds for production runs and general fabrication. Best on mild steel and aluminum where speed and consistency win.</p>
         </div>
-        <div class="capability-card">
-          <h3>TIG Welding</h3>
-          <p>Precision welding for aluminum, stainless steel, and applications requiring superior finish and control.</p>
+        <div class="proc-card reveal">
+          <div class="proc-num">TIG</div>
+          <h3>Precision</h3>
+          <p>Tighter heat control for stainless, aluminum, and any application that needs a clean cosmetic bead. Slower, but right when the finish matters.</p>
         </div>
-        <div class="capability-card">
-          <h3>Stick Welding</h3>
-          <p>Versatile field welding for structural work, repairs, and outdoor applications in any condition.</p>
+        <div class="proc-card reveal">
+          <div class="proc-num">STICK</div>
+          <h3>Field</h3>
+          <p>Hardy on dirty, rusted, or outdoor work where MIG/TIG won&rsquo;t cut it. Wind, weather, and field conditions don&rsquo;t stop a stick rod.</p>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="materials">
-      <h2>Materials We Work With</h2>
-      <ul class="material-list">
-        <li>
-          <span class="material-name">Mild Steel</span>
-          <span class="material-desc">Structural, decorative, and general fabrication</span>
-        </li>
-        <li>
-          <span class="material-name">Stainless Steel</span>
-          <span class="material-desc">Food-grade, marine, and corrosion-resistant applications</span>
-        </li>
-        <li>
-          <span class="material-name">Aluminum</span>
-          <span class="material-desc">Lightweight fabrication, repairs, and custom work</span>
-        </li>
-        <li>
-          <span class="material-name">Pipe</span>
-          <span class="material-desc">Water lines, structural pipe, and industrial applications</span>
-        </li>
-      </ul>
+  <!-- MATERIALS -->
+  <section class="section-dark">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-num on-dark">02 / MATERIALS</div>
+        <h2 class="section-title on-dark">What we run.</h2>
+      </div>
+
+      <div class="material-grid">
+        <div class="material-row reveal">
+          <div class="material-name">Mild Steel</div>
+          <div class="material-desc">Structural, decorative, brackets, gates, frames, repairs.</div>
+        </div>
+        <div class="material-row reveal">
+          <div class="material-name">Stainless Steel</div>
+          <div class="material-desc">Food-grade, marine, corrosion-resistant, exhaust, sanitary.</div>
+        </div>
+        <div class="material-row reveal">
+          <div class="material-name">Aluminum</div>
+          <div class="material-desc">Lightweight fab, RV repair, marine, custom one-off work.</div>
+        </div>
+        <div class="material-row reveal">
+          <div class="material-name">Pipe</div>
+          <div class="material-desc">Water lines, irrigation, structural, well casing, industrial pipe.</div>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="services-list">
-      <h2>What We Weld</h2>
+  <!-- WHAT WE WELD -->
+  <section class="section-light">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-num">03 / SERVICES</div>
+        <h2 class="section-title">What we <em>weld.</em></h2>
+      </div>
+
       <div class="services-grid">
-        <div class="service-item">
-          <h4>🚰 Pipe & Plumbing</h4>
-          <p>Water lines, irrigation systems, and pipe repairs</p>
+        <div class="svc-tile reveal">
+          <div class="svc-tile-num">01</div>
+          <h3>Pipe &amp; Plumbing</h3>
+          <p>Water lines, irrigation systems, pipe repairs, structural pipe, ag and ranch plumbing.</p>
         </div>
-        <div class="service-item">
-          <h4>💧 Sprinkler Systems</h4>
-          <p>Installation, repairs, and custom configurations</p>
+        <div class="svc-tile reveal">
+          <div class="svc-tile-num">02</div>
+          <h3>Sprinkler Systems</h3>
+          <p>Installation, repair, custom configurations, pump stand fabrication.</p>
         </div>
-        <div class="service-item">
-          <h4>🏗️ Fences & Gates</h4>
-          <p>Security fencing, decorative gates, and repairs</p>
+        <div class="svc-tile reveal">
+          <div class="svc-tile-num">03</div>
+          <h3>Fences &amp; Gates</h3>
+          <p>Security fencing, decorative gates, drive-through gates, livestock panels, repairs.</p>
         </div>
-        <div class="service-item">
-          <h4>💧 Wells & Well Heads</h4>
-          <p>Well casing, pump stands, and related infrastructure</p>
+        <div class="svc-tile reveal">
+          <div class="svc-tile-num">04</div>
+          <h3>Wells &amp; Well Heads</h3>
+          <p>Well casing, pump stands, well-head infrastructure, ag well work.</p>
         </div>
-        <div class="service-item">
-          <h4>🔧 Custom Fabrication</h4>
-          <p>Brackets, frames, and one-off projects</p>
+        <div class="svc-tile reveal">
+          <div class="svc-tile-num">05</div>
+          <h3>Custom Fabrication</h3>
+          <p>Brackets, frames, hitches, racks, tank stands, drilling platform mods, one-off builds.</p>
         </div>
-        <div class="service-item">
-          <h4>🛠️ Repairs</h4>
-          <p>Equipment repair, crack fixes, and reinforcement</p>
+        <div class="svc-tile reveal">
+          <div class="svc-tile-num">06</div>
+          <h3>Repair Welding</h3>
+          <p>Cracked frames, broken brackets, equipment damage, structural repair, in-place fixes.</p>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="certifications">
-      <h2>Certifications & Experience</h2>
+  <!-- CERTS -->
+  <section class="section-dark certs-section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-num on-dark">04 / CERTIFIED</div>
+        <h2 class="section-title on-dark">Tested positions.<br /><em>On record.</em></h2>
+      </div>
+
       <div class="cert-grid">
-        <div class="cert-item">
-          <span class="cert-badge">2G</span>
-          <span class="cert-label">Horizontal Position</span>
+        <div class="cert-item reveal">
+          <div class="cert-badge">2G</div>
+          <div class="cert-position">Horizontal</div>
+          <div class="cert-note">Pipe and plate, axis horizontal.</div>
         </div>
-        <div class="cert-item">
-          <span class="cert-badge">3G</span>
-          <span class="cert-label">Vertical Position</span>
+        <div class="cert-item reveal">
+          <div class="cert-badge">3G</div>
+          <div class="cert-position">Vertical</div>
+          <div class="cert-note">Plate, axis vertical &mdash; uphill or downhill.</div>
         </div>
-        <div class="cert-item">
-          <span class="cert-badge">4G</span>
-          <span class="cert-label">Overhead Position</span>
+        <div class="cert-item reveal">
+          <div class="cert-badge">4G</div>
+          <div class="cert-position">Overhead</div>
+          <div class="cert-note">Plate, welded from underneath. The hardest position.</div>
         </div>
-        <div class="cert-item">
-          <span class="cert-badge">12+</span>
-          <span class="cert-label">Years Experience</span>
+        <div class="cert-item reveal">
+          <div class="cert-badge cert-badge-num">12yr</div>
+          <div class="cert-position">On the torch</div>
+          <div class="cert-note">Hands-on welding experience across processes and materials.</div>
         </div>
       </div>
     </div>
+  </section>
 
-    <div class="travel-section">
-      <h2>Mobile Welding Service</h2>
-      <p>We bring our equipment to you. Based in Safford, serving the Copper Corridor.</p>
-      <div class="travel-info">
-        <div class="travel-detail">
-          <strong>First 10 miles:</strong> Free
+  <!-- MOBILE -->
+  <section class="section-light mobile-section">
+    <div class="container">
+      <div class="mobile-grid">
+        <div>
+          <div class="section-num">05 / MOBILE</div>
+          <h2 class="section-title">We bring the rig.<br /><em>You keep the crew.</em></h2>
+          <p class="mobile-desc">
+            Most fab and repair work happens at your gate, not ours. We pack the truck, drive out, and weld where the equipment sits. Standard mobile rates for the corridor:
+          </p>
         </div>
-        <div class="travel-detail">
-          <strong>10-50 miles:</strong> 50¢ per mile
+        <div class="mobile-rates">
+          <div class="rate-row">
+            <span class="rate-row-label">First 10 miles</span>
+            <span class="rate-row-value">Free</span>
+          </div>
+          <div class="rate-row">
+            <span class="rate-row-label">10&ndash;50 miles</span>
+            <span class="rate-row-value">50&cent; <small>per mile</small></span>
+          </div>
+          <div class="rate-row">
+            <span class="rate-row-label">Past 50 miles</span>
+            <span class="rate-row-value rate-quote">Quote</span>
+          </div>
+          <div class="rate-foot">
+            Hourly rate quoted per job. Materials line-itemed. No hidden surcharges.
+          </div>
         </div>
       </div>
-      <p class="service-area">Safford • Thatcher • Pima • Clifton • Morenci • Wilcox</p>
+      <div class="service-area">
+        <span class="area-label">Service area</span>
+        <span class="area-towns">Safford &middot; Thatcher &middot; Pima &middot; Solomon &middot; Clifton &middot; Morenci &middot; Duncan &middot; Willcox</span>
+      </div>
     </div>
+  </section>
 
-    <div class="cta-section">
-      <h2>Get Your Project Started</h2>
-      <p>Contact us for a free estimate on your welding project.</p>
-      <a href={`${base}contact/`} class="btn btn-primary">Request a Quote</a>
+  <!-- CTA -->
+  <section class="cta-block">
+    <div class="cta-inner">
+      <h2>Got something<br />that needs welded?</h2>
+      <p>Photos and measurements get a faster quote.</p>
+      <div class="cta-phones">
+        <a class="cta-phone" href="tel:9288755058">
+          <span class="cta-phone-name">Josephine</span>
+          <span class="cta-phone-num">(928) 875-5058</span>
+        </a>
+        <a class="cta-phone" href="tel:9283226084">
+          <span class="cta-phone-name">Levario</span>
+          <span class="cta-phone-num">(928) 322-6084</span>
+        </a>
+      </div>
+      <div class="cta-email">
+        Or email <a href="mailto:joco457535@gmail.com">joco457535@gmail.com</a>
+      </div>
     </div>
   </section>
 </Layout>
 
 <style>
+  /* === PAGE HERO === */
   .page-hero {
-    background: linear-gradient(135deg, var(--color-dark) 0%, var(--color-secondary) 100%);
-    color: var(--color-light);
-    padding: 4rem 2rem;
-    text-align: center;
+    position: relative;
+    background: var(--charcoal);
+    color: var(--bone);
+    padding: 80px 24px 90px;
+    overflow: hidden;
   }
-
-  .page-hero h1 {
-    font-size: 3rem;
-    font-weight: 800;
-    margin-bottom: 0.5rem;
+  .page-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(ellipse 70% 60% at 70% 30%, rgba(177, 85, 31, 0.20), transparent 60%),
+      radial-gradient(ellipse 60% 80% at 10% 80%, rgba(107, 40, 20, 0.30), transparent 60%);
   }
-
-  .page-hero p {
-    font-size: 1.25rem;
-    color: var(--color-gray-light);
+  .hero-topo {
+    position: absolute;
+    inset: 0;
+    opacity: 0.10;
+    pointer-events: none;
   }
-
-  .content {
-    max-width: 1000px;
+  .page-hero-inner {
+    max-width: 1280px;
     margin: 0 auto;
-    padding: 3rem 2rem;
+    position: relative;
+    z-index: 2;
+  }
+  .page-hero-eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--copper-bright);
+    margin-bottom: 16px;
+    border-top: 3px solid var(--copper-bright);
+    padding-top: 8px;
+    display: inline-block;
+  }
+  .page-hero h1 {
+    font-family: 'Anton', sans-serif;
+    font-size: clamp(48px, 9vw, 128px);
+    line-height: 0.85;
+    text-transform: uppercase;
+    letter-spacing: -0.01em;
+    margin-bottom: 28px;
+  }
+  .page-hero h1 .accent { color: var(--copper-bright); }
+  .page-hero-sub {
+    font-size: clamp(16px, 1.5vw, 20px);
+    max-width: 640px;
+    color: var(--bone-2);
+    line-height: 1.55;
   }
 
-  .content > div {
-    margin-bottom: 4rem;
+  /* === INTRO BAND === */
+  .intro-band {
+    background: var(--bone);
+    color: var(--charcoal);
+    padding: 60px 24px;
+    border-bottom: 2px solid var(--charcoal);
+  }
+  .intro-inner {
+    max-width: 880px;
+    margin: 0 auto;
+  }
+  .intro-inner p {
+    font-size: clamp(20px, 2.4vw, 28px);
+    line-height: 1.4;
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
   }
 
-  .content h2 {
-    font-size: 1.75rem;
-    margin-bottom: 1rem;
-    color: var(--color-dark);
+  /* === SECTION CONTAINERS === */
+  .section-light {
+    background: var(--bone);
+    color: var(--charcoal);
+    padding: 100px 24px;
   }
-
-  .intro p {
-    font-size: 1.125rem;
-    color: var(--color-gray);
-    line-height: 1.8;
+  .section-dark {
+    background: var(--charcoal);
+    color: var(--bone);
+    padding: 100px 24px;
   }
-
-  /* Capabilities */
-  .capability-grid {
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+  .section-head {
+    margin-bottom: 60px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: auto 1fr;
+    gap: 40px;
+    align-items: end;
   }
+  .section-title.on-dark { color: var(--bone); }
+  .section-title.on-dark em { color: var(--copper-bright); }
 
-  .capability-card {
-    background: white;
-    padding: 1.5rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    border-left: 4px solid var(--color-primary);
+  /* === PROCESSES === */
+  .proc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    border: 2px solid var(--charcoal);
   }
-
-  .capability-card h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.5rem;
-    color: var(--color-dark);
-  }
-
-  .capability-card p {
-    color: var(--color-gray);
-    font-size: 0.95rem;
-  }
-
-  /* Materials */
-  .material-list {
-    list-style: none;
-  }
-
-  .material-list li {
+  .proc-card {
+    padding: 36px 28px;
+    border-right: 2px solid var(--charcoal);
+    background: var(--bone);
+    transition: background 0.2s;
+    min-height: 280px;
     display: flex;
-    justify-content: space-between;
-    padding: 1rem;
-    border-bottom: 1px solid var(--color-gray-light);
-    flex-wrap: wrap;
-    gap: 0.5rem;
+    flex-direction: column;
+  }
+  .proc-card:last-child { border-right: none; }
+  .proc-card:hover { background: var(--bone-2); }
+  .proc-num {
+    font-family: 'Anton', sans-serif;
+    font-size: 64px;
+    line-height: 0.85;
+    color: var(--copper);
+    margin-bottom: 20px;
+    letter-spacing: 0.02em;
+  }
+  .proc-card h3 {
+    font-family: 'Anton', sans-serif;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 12px;
+  }
+  .proc-card p {
+    font-size: 15px;
+    color: var(--charcoal-2);
+    line-height: 1.6;
   }
 
+  /* === MATERIALS === */
+  .material-grid {
+    border-top: 1px solid var(--line);
+  }
+  .material-row {
+    padding: 26px 0;
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 40px;
+    align-items: baseline;
+  }
   .material-name {
-    font-weight: 600;
-    color: var(--color-dark);
+    font-family: 'Anton', sans-serif;
+    font-size: 32px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--bone);
   }
-
   .material-desc {
-    color: var(--color-gray);
+    font-size: 15px;
+    color: var(--bone-2);
+    line-height: 1.55;
   }
 
-  /* Services Grid */
+  /* === SERVICES TILES === */
   .services-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
+    border: 2px solid var(--charcoal);
+  }
+  .svc-tile {
+    padding: 32px 28px;
+    border-right: 2px solid var(--charcoal);
+    border-bottom: 2px solid var(--charcoal);
+    background: var(--bone);
+    transition: background 0.2s;
+  }
+  .svc-tile:hover { background: var(--bone-2); }
+  .svc-tile-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--copper);
+    margin-bottom: 14px;
+  }
+  .svc-tile h3 {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin-bottom: 10px;
+  }
+  .svc-tile p {
+    font-size: 14px;
+    color: var(--charcoal-2);
+    line-height: 1.55;
   }
 
-  .service-item {
-    background: var(--color-light);
-    padding: 1.5rem;
-    border-radius: 8px;
-    border: 1px solid var(--color-gray-light);
-  }
-
-  .service-item h4 {
-    font-size: 1.1rem;
-    margin-bottom: 0.5rem;
-    color: var(--color-dark);
-  }
-
-  .service-item p {
-    color: var(--color-gray);
-    font-size: 0.9rem;
-  }
-
-  /* Certifications */
+  /* === CERTS === */
   .cert-grid {
-    display: flex;
-    justify-content: center;
-    gap: 2rem;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 32px;
   }
-
   .cert-item {
     text-align: center;
+    padding: 24px 16px;
   }
-
   .cert-badge {
-    display: block;
-    width: 80px;
-    height: 80px;
-    line-height: 80px;
-    background: var(--color-primary);
-    color: var(--color-dark);
-    font-size: 1.75rem;
-    font-weight: 800;
-    border-radius: 50%;
-    margin: 0 auto 0.5rem;
-  }
-
-  .cert-label {
-    font-size: 0.875rem;
-    color: var(--color-gray);
-  }
-
-  /* Travel */
-  .travel-section {
-    background: var(--color-secondary);
-    color: var(--color-light);
-    padding: 2rem;
-    border-radius: 8px;
-    text-align: center;
-  }
-
-  .travel-section h2 {
-    color: var(--color-light);
-  }
-
-  .travel-section > p {
-    color: var(--color-gray-light);
-    margin-bottom: 1.5rem;
-  }
-
-  .travel-info {
-    display: flex;
+    display: inline-flex;
+    align-items: center;
     justify-content: center;
-    gap: 3rem;
-    flex-wrap: wrap;
+    width: 96px;
+    height: 96px;
+    background: var(--copper);
+    color: var(--charcoal);
+    font-family: 'Anton', sans-serif;
+    font-size: 38px;
+    letter-spacing: 0.02em;
+    margin-bottom: 16px;
+    transform: skew(-8deg);
+  }
+  .cert-badge-num { font-size: 28px; }
+  .cert-position {
+    font-family: 'Anton', sans-serif;
+    font-size: 22px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--bone);
+    margin-bottom: 8px;
+  }
+  .cert-note {
+    font-size: 13px;
+    color: var(--bone-2);
+    line-height: 1.5;
   }
 
-  .travel-detail {
-    color: var(--color-light);
+  /* === MOBILE === */
+  .mobile-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: start;
+    margin-bottom: 50px;
   }
-
-  .travel-detail strong {
-    color: var(--color-primary);
+  .mobile-desc {
+    font-size: 17px;
+    color: var(--charcoal-2);
+    line-height: 1.6;
+    margin-top: 24px;
+  }
+  .mobile-rates {
+    background: var(--charcoal);
+    color: var(--bone);
+    padding: 32px;
+  }
+  .rate-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .rate-row:last-of-type { border-bottom: none; }
+  .rate-row-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--bone-2);
+  }
+  .rate-row-value {
+    font-family: 'Anton', sans-serif;
+    font-size: 32px;
+    color: var(--copper-bright);
+    line-height: 1;
+  }
+  .rate-row-value small {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--bone-2);
+    margin-left: 4px;
+    letter-spacing: 0.12em;
+  }
+  .rate-row-value.rate-quote {
+    font-size: 22px;
+    color: var(--bone);
+  }
+  .rate-foot {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    color: var(--bone-2);
+    line-height: 1.5;
+    opacity: 0.85;
   }
 
   .service-area {
-    margin-top: 1.5rem;
-    color: var(--color-primary-light);
-    font-size: 0.9rem;
+    border-top: 2px solid var(--charcoal);
+    padding-top: 24px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 18px;
+  }
+  .area-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--copper);
+  }
+  .area-towns {
+    font-family: 'Anton', sans-serif;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--charcoal);
   }
 
-  /* CTA */
-  .cta-section {
-    text-align: center;
-    padding: 3rem;
-    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
-    border-radius: 8px;
-    color: var(--color-dark);
-  }
-
-  .cta-section h2 {
-    color: var(--color-dark);
-  }
-
-  .cta-section p {
-    margin-bottom: 1.5rem;
-  }
-
-  .btn {
-    display: inline-block;
-    padding: 0.875rem 2rem;
-    border-radius: 4px;
-    font-weight: 600;
-    transition: all 0.2s;
-  }
-
-  .btn-primary {
-    background: var(--color-dark);
-    color: var(--color-light);
-  }
-
-  .btn-primary:hover {
-    background: var(--color-secondary);
-    transform: translateY(-2px);
-  }
-
-  @media (max-width: 768px) {
-    .page-hero h1 {
-      font-size: 2rem;
-    }
-
-    .material-list li {
-      flex-direction: column;
-    }
-
-    .cert-grid {
-      gap: 1rem;
-    }
-
-    .cert-badge {
-      width: 60px;
-      height: 60px;
-      line-height: 60px;
-      font-size: 1.25rem;
-    }
+  /* === RESPONSIVE === */
+  @media (max-width: 880px) {
+    .page-hero { padding: 60px 20px 70px; }
+    .section-light, .section-dark { padding: 70px 20px; }
+    .section-head { grid-template-columns: 1fr; gap: 16px; }
+    .material-row { grid-template-columns: 1fr; gap: 8px; }
+    .material-name { font-size: 26px; }
+    .mobile-grid { grid-template-columns: 1fr; gap: 32px; }
+    .service-area { flex-direction: column; gap: 8px; }
+    .area-towns { font-size: 16px; line-height: 1.4; }
   }
 </style>

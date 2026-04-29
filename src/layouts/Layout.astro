@@ -2,9 +2,14 @@
 interface Props {
   title: string;
   description?: string;
+  ogImage?: string;
 }
 
-const { title, description = "JoCo Manufacturing LLC - Welding, Custom Covers & Upholstery in Arizona's Copper Corridor" } = Astro.props;
+const {
+  title,
+  description = "JoCo Manufacturing LLC — welding, custom covers, and upholstery across Arizona's Copper Corridor. 12 years of certified welding. Mobile service from Safford to Willcox, Clifton, Morenci.",
+  ogImage,
+} = Astro.props;
 const base = import.meta.env.BASE_URL;
 ---
 
@@ -14,308 +19,565 @@ const base = import.meta.env.BASE_URL;
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content={description} />
+    <meta name="theme-color" content="#1a1612" />
+    <meta property="og:title" content={`${title} — JoCo Manufacturing`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    {ogImage && <meta property="og:image" content={ogImage} />}
     <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
     <title>{title} | JoCo Manufacturing</title>
   </head>
   <body>
-    <header>
-      <nav>
-        <a href={base} class="logo">
-          <span class="logo-joco">JoCo</span>
-          <span class="logo-mfg">Manufacturing</span>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <a href={base} class="brand-mark" aria-label="JoCo Manufacturing home">
+          <div class="brand-glyph">JC</div>
+          <div class="brand-text">
+            JoCo Manufacturing
+            <small>WELDING · COVERS · UPHOLSTERY</small>
+          </div>
         </a>
-        <ul class="nav-links">
-          <li><a href={base}>Home</a></li>
-          <li><a href={`${base}welding/`}>Welding</a></li>
-          <li><a href={`${base}covers/`}>Covers & Tarps</a></li>
-          <li><a href={`${base}upholstery/`}>Upholstery</a></li>
-          <li><a href={`${base}contact/`} class="btn-contact">Contact</a></li>
-        </ul>
-        <button class="mobile-menu" aria-label="Toggle menu">
-          <span></span>
-          <span></span>
-          <span></span>
+        <nav class="topbar-nav" aria-label="Primary navigation">
+          <a href={`${base}welding/`}>Welding</a>
+          <a href={`${base}covers/`}>Covers</a>
+          <a href={`${base}upholstery/`}>Upholstery</a>
+          <a href={`${base}contact/`}>Contact</a>
+        </nav>
+        <a class="top-call" href="tel:9288755058" aria-label="Call Josephine">
+          <span class="pulse"></span>
+          <span class="top-call-text">(928) 875-5058</span>
+        </a>
+        <button class="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
         </button>
-      </nav>
-    </header>
+      </div>
+      <div class="topbar-mobile">
+        <a href={`${base}welding/`}>Welding</a>
+        <a href={`${base}covers/`}>Covers</a>
+        <a href={`${base}upholstery/`}>Upholstery</a>
+        <a href={`${base}contact/`}>Contact</a>
+        <a href="tel:9288755058" class="mobile-call">Call Josephine · (928) 875-5058</a>
+      </div>
+    </div>
 
-    <main>
-      <slot />
-    </main>
+    <main><slot /></main>
 
     <footer>
-      <div class="footer-content">
-        <div class="footer-brand">
-          <span class="logo-joco">JoCo</span>
-          <span class="logo-mfg">Manufacturing LLC</span>
-          <p>Serving Arizona's Copper Corridor with quality welding, custom covers, and upholstery.</p>
-        </div>
-        <div class="footer-services">
-          <h4>Services</h4>
-          <ul>
-            <li><a href={`${base}welding/`}>Welding</a></li>
-            <li><a href={`${base}covers/`}>Covers & Tarps</a></li>
-            <li><a href={`${base}upholstery/`}>Upholstery</a></li>
-          </ul>
+      <div class="footer-inner">
+        <div class="footer-left">
+          <div class="footer-brand">JoCo Manufacturing</div>
+          <div class="footer-tag">Welding · Covers · Upholstery</div>
+          <div class="footer-parent">
+            Doing business as Copper Corridor Hotshot &amp; Delivery for parts running and regional delivery.
+          </div>
         </div>
         <div class="footer-contact">
-          <h4>Service Area</h4>
-          <p>Safford • Thatcher • Pima</p>
-          <p>Clifton • Morenci • Wilcox</p>
-          <p class="travel-note">50 mile radius from Safford</p>
+          <div class="footer-phones">
+            <a href="tel:9288755058"><strong>Josephine</strong> (928) 875-5058</a>
+            <a href="tel:9283226084"><strong>Levario</strong> (928) 322-6084</a>
+          </div>
+          <a class="footer-email" href="mailto:joco457535@gmail.com">joco457535@gmail.com</a>
+          <div class="footer-meta">
+            Safford, Arizona<br />
+            By appointment · 50mi service radius
+          </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; {new Date().getFullYear()} JoCo Manufacturing LLC. All rights reserved.</p>
+        <span>&copy; {new Date().getFullYear()} JoCo Manufacturing LLC</span>
+        <span>Graham County, Arizona</span>
       </div>
     </footer>
 
     <script>
-      const mobileMenu = document.querySelector('.mobile-menu');
-      const navLinks = document.querySelector('.nav-links');
-
-      mobileMenu?.addEventListener('click', () => {
-        navLinks?.classList.toggle('active');
-        mobileMenu.classList.toggle('active');
+      const toggle = document.querySelector<HTMLButtonElement>('.mobile-toggle');
+      const mobile = document.querySelector<HTMLElement>('.topbar-mobile');
+      toggle?.addEventListener('click', () => {
+        const open = mobile?.classList.toggle('active') ?? false;
+        toggle.classList.toggle('active', open);
+        toggle.setAttribute('aria-expanded', String(open));
       });
+
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('in');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
     </script>
+
+    <style is:global>
+      :root {
+        --copper: #b1551f;
+        --copper-deep: #8a3f15;
+        --copper-bright: #d4691e;
+        --charcoal: #1a1612;
+        --charcoal-2: #2a241e;
+        --bone: #f4ede0;
+        --bone-2: #e8dfcd;
+        --rust: #6b2814;
+        --hi-vis: #f5c518;
+        --line: rgba(244, 237, 224, 0.12);
+      }
+
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        font-family: 'Work Sans', system-ui, sans-serif;
+        background: var(--charcoal);
+        color: var(--bone);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+      img { max-width: 100%; height: auto; display: block; }
+      a { color: inherit; text-decoration: none; }
+
+      /* Subtle scanline texture */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        opacity: 0.04;
+        background-image: repeating-linear-gradient(
+          0deg, transparent, transparent 2px,
+          rgba(255, 255, 255, 0.5) 2px, rgba(255, 255, 255, 0.5) 3px
+        );
+        mix-blend-mode: overlay;
+      }
+
+      /* === TOPBAR === */
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        background: var(--charcoal);
+        border-bottom: 1px solid var(--line);
+        backdrop-filter: blur(10px);
+      }
+      .topbar-inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 14px 24px;
+        display: flex;
+        align-items: center;
+        gap: 24px;
+      }
+      .brand-mark {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--bone);
+        flex-shrink: 0;
+      }
+      .brand-glyph {
+        width: 36px;
+        height: 36px;
+        background: var(--copper);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: 'Anton', sans-serif;
+        font-size: 20px;
+        color: var(--charcoal);
+        transform: skew(-8deg);
+        flex-shrink: 0;
+        letter-spacing: 0.02em;
+      }
+      .brand-text {
+        font-family: 'Anton', sans-serif;
+        font-size: 18px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        line-height: 1;
+      }
+      .brand-text small {
+        display: block;
+        font-family: 'Work Sans', sans-serif;
+        font-size: 9px;
+        letter-spacing: 0.18em;
+        color: var(--copper-bright);
+        margin-top: 4px;
+        font-weight: 600;
+      }
+      .topbar-nav {
+        display: flex;
+        gap: 22px;
+        margin-left: auto;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 12px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+      }
+      .topbar-nav a {
+        color: var(--bone-2);
+        padding: 6px 0;
+        border-bottom: 1px solid transparent;
+        transition: all 0.18s;
+      }
+      .topbar-nav a:hover { color: var(--copper-bright); border-bottom-color: var(--copper); }
+      .top-call {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 700;
+        font-size: 14px;
+        padding: 10px 16px;
+        background: var(--copper);
+        color: var(--charcoal);
+        transition: background 0.2s;
+        flex-shrink: 0;
+      }
+      .top-call:hover { background: var(--copper-bright); }
+      .top-call .pulse {
+        width: 8px; height: 8px;
+        border-radius: 50%;
+        background: var(--charcoal);
+        animation: pulse 1.6s ease-in-out infinite;
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+      .mobile-toggle {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        padding: 6px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+      }
+      .mobile-toggle span {
+        width: 24px;
+        height: 2px;
+        background: var(--bone);
+        transition: all 0.25s;
+      }
+      .mobile-toggle.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+      .mobile-toggle.active span:nth-child(2) { opacity: 0; }
+      .mobile-toggle.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+      .topbar-mobile {
+        display: none;
+        flex-direction: column;
+        padding: 0 24px;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.25s ease, padding 0.25s ease;
+        border-top: 1px solid var(--line);
+        background: var(--charcoal);
+      }
+      .topbar-mobile.active {
+        max-height: 400px;
+        padding: 16px 24px 24px;
+      }
+      .topbar-mobile a {
+        font-family: 'Anton', sans-serif;
+        font-size: 22px;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--bone);
+        padding: 12px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .topbar-mobile a.mobile-call {
+        color: var(--copper-bright);
+        border-bottom: none;
+        font-size: 18px;
+        padding-top: 18px;
+      }
+
+      /* === TYPOGRAPHY HELPERS === */
+      .display {
+        font-family: 'Anton', 'Impact', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.01em;
+        line-height: 0.9;
+      }
+      .mono { font-family: 'JetBrains Mono', monospace; }
+
+      /* === SECTION HEAD (numbered, copper rule) === */
+      .section-num {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 13px;
+        letter-spacing: 0.2em;
+        color: var(--copper);
+        border-top: 3px solid var(--copper);
+        padding-top: 8px;
+        text-transform: uppercase;
+      }
+      .section-num.on-dark {
+        color: var(--copper-bright);
+        border-color: var(--copper-bright);
+      }
+      .section-title {
+        font-family: 'Anton', sans-serif;
+        font-size: clamp(40px, 6vw, 88px);
+        line-height: 0.9;
+        text-transform: uppercase;
+        letter-spacing: -0.01em;
+      }
+      .section-title em {
+        font-style: normal;
+        color: var(--copper);
+      }
+      .section-title.on-dark em { color: var(--copper-bright); }
+
+      /* === BUTTONS === */
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        padding: 22px 32px;
+        background: var(--copper);
+        color: var(--charcoal);
+        font-family: 'Anton', sans-serif;
+        font-size: 22px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 2px solid var(--copper);
+        transition: all 0.2s;
+      }
+      .btn-primary:hover {
+        background: var(--copper-bright);
+        border-color: var(--copper-bright);
+        transform: translate(-2px, -2px);
+        box-shadow: 4px 4px 0 var(--charcoal-2);
+      }
+      .btn-primary .arrow { transition: transform 0.2s; }
+      .btn-primary:hover .arrow { transform: translateX(4px); }
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 22px 28px;
+        background: transparent;
+        color: var(--bone);
+        font-family: 'Anton', sans-serif;
+        font-size: 18px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        border: 2px solid var(--bone);
+        transition: all 0.2s;
+      }
+      .btn-secondary:hover {
+        background: var(--bone);
+        color: var(--charcoal);
+      }
+      .btn-on-light.btn-secondary {
+        color: var(--charcoal);
+        border-color: var(--charcoal);
+      }
+      .btn-on-light.btn-secondary:hover {
+        background: var(--charcoal);
+        color: var(--bone);
+      }
+
+      /* === CTA BLOCK (both phones) === */
+      .cta-block {
+        background: var(--copper);
+        color: var(--charcoal);
+        padding: 80px 24px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .cta-block::before, .cta-block::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        width: 80px;
+        height: 4px;
+        background: var(--charcoal);
+        transform: translateY(-50%);
+      }
+      .cta-block::before { left: 0; }
+      .cta-block::after { right: 0; }
+      .cta-inner {
+        max-width: 900px;
+        margin: 0 auto;
+        position: relative;
+      }
+      .cta-block h2 {
+        font-family: 'Anton', sans-serif;
+        font-size: clamp(36px, 5.5vw, 72px);
+        line-height: 0.92;
+        text-transform: uppercase;
+        margin-bottom: 24px;
+      }
+      .cta-block p {
+        font-size: 18px;
+        margin-bottom: 32px;
+        max-width: 620px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .cta-phones {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .cta-phone {
+        display: inline-flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 4px;
+        background: var(--charcoal);
+        color: var(--bone);
+        padding: 22px 36px;
+        font-family: 'Anton', sans-serif;
+        transition: all 0.2s;
+        min-width: 240px;
+      }
+      .cta-phone-name {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--copper-bright);
+      }
+      .cta-phone-num {
+        font-size: clamp(26px, 4vw, 38px);
+        letter-spacing: 0.04em;
+      }
+      .cta-phone:hover {
+        background: #000;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 0 var(--charcoal-2);
+      }
+      .cta-email {
+        margin-top: 24px;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 13px;
+        letter-spacing: 0.12em;
+        opacity: 0.85;
+      }
+      .cta-email a { text-decoration: underline; }
+
+      /* === FOOTER === */
+      footer {
+        background: var(--charcoal);
+        color: var(--bone-2);
+        padding: 50px 24px 30px;
+        border-top: 1px solid var(--line);
+      }
+      .footer-inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: end;
+        margin-bottom: 30px;
+      }
+      .footer-brand {
+        font-family: 'Anton', sans-serif;
+        font-size: 26px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--bone);
+      }
+      .footer-tag {
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 11px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--copper-bright);
+        margin-top: 4px;
+      }
+      .footer-parent {
+        font-family: 'Work Sans', sans-serif;
+        font-size: 12px;
+        line-height: 1.55;
+        color: var(--bone-2);
+        opacity: 0.7;
+        margin-top: 16px;
+        max-width: 380px;
+      }
+      .footer-contact {
+        text-align: right;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 13px;
+        line-height: 1.8;
+      }
+      .footer-phones {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        margin-bottom: 12px;
+      }
+      .footer-phones a {
+        color: var(--bone);
+      }
+      .footer-phones a:hover { color: var(--copper-bright); }
+      .footer-phones a strong {
+        color: var(--copper-bright);
+        margin-right: 8px;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-size: 11px;
+      }
+      .footer-email {
+        display: inline-block;
+        color: var(--copper-bright);
+        text-decoration: underline;
+        margin-bottom: 10px;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+      }
+      .footer-meta {
+        opacity: 0.7;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+      }
+      .footer-bottom {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 16px;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 10px;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--bone-2);
+        opacity: 0.6;
+      }
+
+      /* === SHARED REVEAL === */
+      .reveal { opacity: 0; transform: translateY(20px); transition: all 0.7s ease; }
+      .reveal.in { opacity: 1; transform: translateY(0); }
+
+      /* === RESPONSIVE === */
+      @media (max-width: 880px) {
+        .topbar-nav { display: none; }
+        .mobile-toggle { display: flex; }
+        .topbar-mobile { display: flex; }
+        .top-call { padding: 8px 12px; font-size: 12px; }
+        .top-call-text { display: none; }
+        .top-call::after {
+          content: "CALL";
+          font-family: 'Anton', sans-serif;
+          letter-spacing: 0.1em;
+          font-size: 13px;
+        }
+        .footer-inner { grid-template-columns: 1fr; }
+        .footer-contact { text-align: left; }
+      }
+    </style>
   </body>
 </html>
-
-<style is:global>
-  :root {
-    --color-primary: #b87333;
-    --color-primary-dark: #a06429;
-    --color-primary-light: #d4956a;
-    --color-secondary: #292524;
-    --color-dark: #1c1917;
-    --color-light: #fafaf9;
-    --color-gray: #78716c;
-    --color-gray-light: #e7e5e4;
-    --font-heading: 'Inter', 'Segoe UI', system-ui, sans-serif;
-    --font-body: 'Inter', 'Segoe UI', system-ui, sans-serif;
-  }
-
-  * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-  }
-
-  html {
-    scroll-behavior: smooth;
-  }
-
-  body {
-    font-family: var(--font-body);
-    background-color: var(--color-light);
-    color: var(--color-secondary);
-    line-height: 1.6;
-  }
-
-  a {
-    color: inherit;
-    text-decoration: none;
-  }
-
-  img {
-    max-width: 100%;
-    height: auto;
-  }
-
-  /* Header */
-  header {
-    background: var(--color-dark);
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
-  }
-
-  nav {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 1rem 2rem;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-  }
-
-  .logo {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.2;
-  }
-
-  .logo-joco {
-    font-size: 1.75rem;
-    font-weight: 800;
-    color: var(--color-primary);
-    letter-spacing: -0.5px;
-  }
-
-  .logo-mfg {
-    font-size: 0.875rem;
-    color: var(--color-gray-light);
-    text-transform: uppercase;
-    letter-spacing: 2px;
-  }
-
-  .nav-links {
-    display: flex;
-    list-style: none;
-    gap: 2rem;
-    align-items: center;
-  }
-
-  .nav-links a {
-    color: var(--color-light);
-    font-weight: 500;
-    transition: color 0.2s;
-  }
-
-  .nav-links a:hover {
-    color: var(--color-primary);
-  }
-
-  .btn-contact {
-    background: var(--color-primary);
-    color: var(--color-dark) !important;
-    padding: 0.5rem 1.25rem;
-    border-radius: 4px;
-    font-weight: 600;
-    transition: background 0.2s;
-  }
-
-  .btn-contact:hover {
-    background: var(--color-primary-dark);
-  }
-
-  .mobile-menu {
-    display: none;
-    flex-direction: column;
-    gap: 5px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 5px;
-  }
-
-  .mobile-menu span {
-    width: 25px;
-    height: 3px;
-    background: var(--color-light);
-    transition: all 0.3s;
-  }
-
-  /* Footer */
-  footer {
-    background: var(--color-dark);
-    color: var(--color-light);
-    padding: 3rem 2rem 1rem;
-  }
-
-  .footer-content {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr;
-    gap: 3rem;
-  }
-
-  .footer-brand .logo-joco {
-    font-size: 1.5rem;
-  }
-
-  .footer-brand p {
-    margin-top: 1rem;
-    color: var(--color-gray);
-  }
-
-  footer h4 {
-    color: var(--color-primary);
-    margin-bottom: 1rem;
-    font-size: 1rem;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-  }
-
-  .footer-services ul {
-    list-style: none;
-  }
-
-  .footer-services li {
-    margin-bottom: 0.5rem;
-  }
-
-  .footer-services a {
-    color: var(--color-gray);
-    transition: color 0.2s;
-  }
-
-  .footer-services a:hover {
-    color: var(--color-primary);
-  }
-
-  .footer-contact p {
-    color: var(--color-gray);
-    margin-bottom: 0.25rem;
-  }
-
-  .footer-contact .travel-note {
-    margin-top: 0.5rem;
-    font-size: 0.85rem;
-    color: var(--color-primary-light);
-  }
-
-  .footer-bottom {
-    max-width: 1200px;
-    margin: 2rem auto 0;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--color-secondary);
-    text-align: center;
-    color: var(--color-gray);
-    font-size: 0.875rem;
-  }
-
-  /* Mobile */
-  @media (max-width: 768px) {
-    .nav-links {
-      position: absolute;
-      top: 100%;
-      left: 0;
-      right: 0;
-      background: var(--color-dark);
-      flex-direction: column;
-      padding: 1rem 2rem 2rem;
-      gap: 1rem;
-      display: none;
-      border-top: 1px solid var(--color-secondary);
-    }
-
-    .nav-links.active {
-      display: flex;
-    }
-
-    .mobile-menu {
-      display: flex;
-    }
-
-    .mobile-menu.active span:nth-child(1) {
-      transform: rotate(45deg) translate(5px, 5px);
-    }
-
-    .mobile-menu.active span:nth-child(2) {
-      opacity: 0;
-    }
-
-    .mobile-menu.active span:nth-child(3) {
-      transform: rotate(-45deg) translate(7px, -6px);
-    }
-
-    .footer-content {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-  }
-</style>
