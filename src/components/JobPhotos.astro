@@ -1,0 +1,66 @@
+---
+interface Props {
+  num: string;
+}
+
+const { num } = Astro.props;
+const base = import.meta.env.BASE_URL;
+
+const photos = [
+  {
+    file: 'ramp-repair-before.jpg',
+    label: 'Before',
+    text: 'Bar grating crushed and torn loose at the foot of the ramp.',
+    alt: 'Steel ramp with bent, broken bar grating at its lower edge',
+  },
+  {
+    file: 'ramp-repair-during.jpg',
+    label: 'During',
+    text: 'Damaged section cut out, new cross supports welded between the beams.',
+    alt: 'Ramp with the damaged grating removed and new steel cross supports welded between the beams',
+  },
+  {
+    file: 'ramp-repair-after.jpg',
+    label: 'After',
+    text: 'New angle-iron treads and steel plate welded in place.',
+    alt: 'Repaired ramp with four new angle-iron treads and a steel plate welded in place',
+  },
+];
+---
+
+<section class="jobs">
+  <div class="jobs-inner">
+    <div class="section-num on-dark">{num} / RECENT WORK</div>
+    <h2 class="section-title on-dark">Ramp repair,<br /><em>welded on site.</em></h2>
+    <div class="jobs-grid">
+      {photos.map((p) => (
+        <figure>
+          <img src={`${base}jobs/${p.file}`} alt={p.alt} width="1000" height="1000" loading="lazy" />
+          <figcaption><strong>{p.label}</strong>{p.text}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .jobs { background: var(--charcoal-2); padding: 96px 24px; }
+  .jobs-inner { max-width: 1200px; margin: 0 auto; }
+  .jobs .section-title { margin: 24px 0 48px; }
+  .jobs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  figure { margin: 0; }
+  figure img { width: 100%; }
+  figcaption { margin-top: 16px; color: var(--bone-2); font-size: 16px; }
+  figcaption strong {
+    display: block;
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: var(--copper-bright);
+  }
+  @media (max-width: 760px) {
+    .jobs { padding: 64px 20px; }
+    .jobs-grid { grid-template-columns: 1fr; gap: 40px; }
+  }
+</style>
