@@ -565,9 +565,16 @@ const base = import.meta.env.BASE_URL;
       /* === RESPONSIVE === */
       @media (max-width: 880px) {
         .topbar-nav { display: none; }
-        .mobile-toggle { display: flex; }
+        .mobile-toggle {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 44px;
+          height: 44px;
+          flex-shrink: 0;
+        }
         .topbar-mobile { display: flex; }
-        .top-call { padding: 8px 12px; font-size: 12px; }
+        .top-call { margin-left: auto; padding: 8px 12px; font-size: 12px; }
         .top-call-text { display: none; }
         .top-call::after {
           content: "CALL";
@@ -577,6 +584,15 @@ const base = import.meta.env.BASE_URL;
         }
         .footer-inner { grid-template-columns: 1fr; }
         .footer-contact { text-align: left; }
+      }
+
+      /* Phones: keep the logo, call button and menu button on one screen width */
+      @media (max-width: 480px) {
+        .topbar-inner { padding: 12px 16px; gap: 10px; }
+        .brand-mark { gap: 10px; flex-shrink: 1; min-width: 0; }
+        .brand-text { font-size: 15px; }
+        .brand-text small { display: none; }
+        .top-call .pulse { display: none; }
       }
     </style>
   </body>
