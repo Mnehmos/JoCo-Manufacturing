@@ -31,7 +31,13 @@ const photos = [
 <section class="jobs">
   <div class="jobs-inner">
     <div class="section-num on-dark">{num} / RECENT WORK</div>
-    <h2 class="section-title on-dark">Ramp repair,<br /><em>welded on site.</em></h2>
+    <div class="jobs-lead">
+      <div>
+        <h2 class="section-title on-dark">Ramp repair,<br /><em>welded on site.</em></h2>
+        <p>The foot of this steel ramp was crushed. We cut out the damage, welded in new supports, and finished it with angle-iron treads.</p>
+      </div>
+      <img src={`${base}jobs/ramp-repair-welding.jpg`} alt="Welder in a hood and gloves welding a new steel cross support into the ramp, with sparks flying" width="1200" height="1320" loading="lazy" />
+    </div>
     <div class="jobs-grid">
       {photos.map((p) => (
         <figure>
@@ -46,7 +52,15 @@ const photos = [
 <style>
   .jobs { background: var(--charcoal-2); padding: 96px 24px; }
   .jobs-inner { max-width: 1200px; margin: 0 auto; }
-  .jobs .section-title { margin: 24px 0 48px; }
+  .jobs-lead {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+    margin: 32px 0 48px;
+  }
+  .jobs-lead p { margin-top: 24px; max-width: 44ch; font-size: 18px; color: var(--bone-2); }
+  .jobs-lead img { width: 100%; }
   .jobs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
   figure { margin: 0; }
   figure img { width: 100%; }
@@ -61,6 +75,7 @@ const photos = [
   }
   @media (max-width: 760px) {
     .jobs { padding: 64px 20px; }
+    .jobs-lead { grid-template-columns: 1fr; gap: 32px; margin: 24px 0 40px; }
     .jobs-grid { grid-template-columns: 1fr; gap: 40px; }
   }
 </style>
